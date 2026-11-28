@@ -75,11 +75,9 @@ body {
   min-width: 0;
   min-height: calc(100vh - 77px);
   padding: 40px clamp(24px, 3vw, 48px) 48px;
-  color: #f0e4e5;
-  background-color: var(--wine);
-  background-image:
-    radial-gradient(circle at 15% 0%, rgba(248, 113, 113, 0.2), transparent 34%),
-    linear-gradient(155deg, var(--wine) 15%, #35161c 65%, var(--wine-light));
+  color: #5f4c4f;
+  background: #fff;
+  border-right: 1px solid #eadfdf;
 }
 
 .sidebar section {
@@ -90,14 +88,14 @@ body {
   display: inline-block;
   margin: 0 0 20px;
   padding-bottom: 4px;
-  color: #fff;
-  border-bottom: 2px solid var(--accent-light);
+  color: var(--wine);
+  border-bottom: 2px solid var(--accent);
   font-size: 1.15rem;
 }
 
 .sidebar h3 {
   margin: 0 0 14px;
-  color: #fca5a5;
+  color: var(--accent);
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif;
   font-size: 0.76rem;
   letter-spacing: 0.1em;
@@ -105,27 +103,27 @@ body {
 }
 
 .sidebar .item-list {
-  color: #f0e4e5;
+  color: #5f4c4f;
   font-size: 0.92rem;
 }
 
 .sidebar .item-title {
-  color: #fff8f8;
+  color: var(--ink);
 }
 
 .sidebar .item-list li {
   margin-bottom: 18px;
   padding-left: 14px;
-  border-left: 2px solid rgba(253, 164, 175, 0.3);
+  border-left: 2px solid rgba(180, 35, 47, 0.22);
 }
 
 .sidebar .item-date {
-  color: #c9a8ab;
+  color: var(--muted);
 }
 
 .sidebar section a,
 .links a {
-  color: #fca5a5;
+  color: var(--accent);
 }
 
 header {
@@ -152,14 +150,14 @@ header {
 
 .intro h1 {
   margin: 0 0 14px;
-  color: #fff;
+  color: var(--wine);
   font-size: clamp(1.8rem, 2.6vw, 2.35rem);
   line-height: 1.2;
 }
 
 .affiliation {
   margin: 0 0 16px;
-  color: #e7d6d8;
+  color: var(--muted);
   font-size: 0.96rem;
 }
 
@@ -400,7 +398,7 @@ main section a {
 }
 
 #contact p {
-  color: #e7d6d8;
+  color: #5f4c4f;
   overflow-wrap: anywhere;
 }
 
@@ -501,8 +499,8 @@ body.zh .lang-zh {
     align-items: center;
     width: 100%;
     padding: 32px 28px;
-    background-color: var(--wine);
-    background-image: radial-gradient(circle at 10% 0%, rgba(248, 113, 113, 0.2), transparent 40%);
+    background: #fff;
+    border-bottom: 1px solid #eadfdf;
   }
 
   main {
@@ -515,14 +513,15 @@ body.zh .lang-zh {
     order: 2;
     margin: 0;
     padding: 32px 28px;
-    background: var(--wine);
+    background: #fff;
+    border-top: 1px solid #eadfdf;
   }
 
   .sidebar #contact {
     order: 3;
     margin: 0;
     padding: 0 28px 32px;
-    background: var(--wine);
+    background: #fff;
   }
 
   .profile {
