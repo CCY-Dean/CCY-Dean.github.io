@@ -5,35 +5,41 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Canyang Chen</title>
   <meta name="description" content="Personal academic website of Canyang Chen.">
-  <link rel="stylesheet" href="style.css?v=3">
+  <link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
-  <button id="lang-toggle" type="button" aria-label="Switch language">中文</button>
-
   <div class="container">
-    <header>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a class="site-name" href="#top">Canyang Chen</a>
+      <div class="nav-links">
+        <a href="#research"><span class="lang-en">Research</span><span class="lang-zh">研究工作</span></a>
+        <a href="#background"><span class="lang-en">Background</span><span class="lang-zh">个人背景</span></a>
+        <a href="#contact"><span class="lang-en">Contact</span><span class="lang-zh">联系方式</span></a>
+        <button id="lang-toggle" type="button" aria-label="Switch language">中文</button>
+      </div>
+    </nav>
+
+    <header id="top">
       <img class="profile" src="assets/profile.jpg" alt="Canyang Chen">
       <div class="intro">
         <h1>
           <span class="lang-en">Canyang Chen</span><span class="lang-zh">陈灿阳</span>
         </h1>
+        <p class="research-tagline">
+          <span class="lang-en">Building adaptive world models for embodied intelligence.</span>
+          <span class="lang-zh">面向具身智能，构建自适应世界模型。</span>
+        </p>
         <p class="affiliation">
           <span class="lang-en">M.S. Student in Electronic Information<br>
           Southern University of Science and Technology (SUSTech)</span>
           <span class="lang-zh">电子信息专业 硕士研究生<br>
           南方科技大学</span>
         </p>
-        <nav class="links">
+        <nav class="links" aria-label="Personal links">
           <a href="mailto:1712794418@qq.com"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>Email</a> /
           <a href="https://github.com/CCY-Dean" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.19-1.49 3.15-1.18 3.15-1.18.62 1.58.23 2.75.11 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.67.41.35.77 1.05.77 2.12 0 1.53-.01 2.76-.01 3.14 0 .3.2.67.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>GitHub</a>
         </nav>
-      </div>
-    </header>
-
-    <main>
-      <section id="about">
-        <h2><span class="lang-en">About</span><span class="lang-zh">关于我</span></h2>
-        <p>
+        <p class="bio">
           <span class="lang-en">I am a first-year master's student in Electronic Information at the
           Southern University of Science and Technology (SUSTech), advised by
           <a href="https://web.ial-cvmi.com/" target="_blank" rel="noopener">Prof. Zhongrui Wang</a>
@@ -47,69 +53,113 @@
           研究方向为面向具身智能的<strong>世界动作模型（World Action Model）</strong>和
           <strong>视觉-语言-动作模型（VLA）</strong>。</span>
         </p>
-      </section>
+      </div>
+    </header>
 
-      <section id="education">
-        <h2><span class="lang-en">Education</span><span class="lang-zh">教育经历</span></h2>
-        <ul class="item-list">
-          <li>
-            <span class="item-title">
-              <span class="lang-en">M.S. in Electronic Information, Southern University of Science and Technology (SUSTech)</span>
-              <span class="lang-zh">南方科技大学，电子信息专业，硕士</span>
-            </span>
-            <span class="item-date">
-              <span class="lang-en">2026 – 2029 (expected)</span>
-              <span class="lang-zh">2026 – 2029（预计）</span>
-            </span>
+    <main>
+      <section id="research">
+        <h2><span class="lang-en">Selected Research</span><span class="lang-zh">精选研究</span></h2>
+        <ul class="research-list">
+          <li class="research-item">
+            <div class="research-heading">
+              <span class="item-title">AnyStep-WAM: Budget-Aligned Distillation and Adaptive Inference for World Action Models</span>
+              <span class="item-desc">Rui Wang, Xiangyu Wang, Donglin Yang, Yibo Li, <strong>Canyang Chen</strong>, Zhongrui Wang, Xiaojuan Qi.<br>
+              <span class="lang-en"><em>arXiv preprint arXiv:2609.33748</em>, 2026.</span>
+              <span class="lang-zh"><em>arXiv 预印本 arXiv:2609.33748</em>，2026。</span>
+              [<a href="https://arxiv.org/abs/2609.33748" target="_blank" rel="noopener">arXiv</a>]
+              [<a href="https://arxiv.org/pdf/2609.33748" target="_blank" rel="noopener">PDF</a>]</span>
+            </div>
+            <figure class="paper-figure">
+              <a href="assets/publications/anystep-wam-framework.png" target="_blank" rel="noopener">
+                <img src="assets/publications/anystep-wam-framework.png" alt="AnyStep-WAM framework for budget-aligned distillation and adaptive inference" loading="lazy">
+              </a>
+              <figcaption>
+                <span class="lang-en">Framework: budget-aligned distillation and adaptive inference (Figure 2 in the paper).</span>
+                <span class="lang-zh">方法框架：预算对齐蒸馏与自适应推理（论文图 2）。</span>
+              </figcaption>
+            </figure>
+            <p class="paper-summary">
+              <span class="lang-en">AnyStep-WAM allows a single world action model to adjust its denoising budget at inference time. Budget-aligned teacher-trajectory distillation supports prediction across different budgets, while a risk-benefit scheduler assigns fewer steps to easy action chunks and more steps to precision-critical ones, reducing computation while maintaining baseline success rates.</span>
+              <span class="lang-zh">AnyStep-WAM 使单个世界动作模型能够在推理时动态调整去噪预算。预算对齐的教师轨迹蒸馏让模型支持不同步数的预测，风险—收益调度器则为简单动作块分配较少步数、为高精度要求的动作块分配较多步数，在降低计算量的同时保持基线任务成功率。</span>
+            </p>
           </li>
-          <li>
-            <span class="item-title">
-              <span class="lang-en">B.Eng. in Electronic Information Engineering, South China Normal University (SCNU)</span>
-              <span class="lang-zh">华南师范大学，电子信息工程专业，本科</span>
-            </span>
-            <span class="item-date">2022 – 2026</span>
+          <li class="research-item">
+            <div class="research-heading">
+              <span class="item-title">When to Trust Imagination: Adaptive Action Execution for World Action Models</span>
+              <span class="item-desc">Rui Wang, Yue Zhang, <strong>Canyang Chen</strong>, Jiehong Lin, Zhongrui Wang, Xiaojuan Qi.<br>
+              <span class="lang-en"><em>arXiv preprint arXiv:2605.06222</em>, 2026.</span>
+              <span class="lang-zh"><em>arXiv 预印本 arXiv:2605.06222</em>，2026。</span>
+              [<a href="https://arxiv.org/abs/2605.06222" target="_blank" rel="noopener">arXiv</a>]
+              [<a href="https://arxiv.org/pdf/2605.06222" target="_blank" rel="noopener">PDF</a>]</span>
+            </div>
+            <figure class="paper-figure">
+              <a href="assets/publications/ffdc-wam-framework.png" target="_blank" rel="noopener">
+                <img src="assets/publications/ffdc-wam-framework.png" alt="FFDC-WAM architecture and future forward dynamics causal attention" loading="lazy">
+              </a>
+              <figcaption>
+                <span class="lang-en">Framework: adaptive execution through future–reality verification (Figure 2 in the paper).</span>
+                <span class="lang-zh">方法框架：通过未来—现实验证实现自适应执行（论文图 2）。</span>
+              </figcaption>
+            </figure>
+            <p class="paper-summary">
+              <span class="lang-en">FFDC-WAM adaptively decides when to stop executing predicted actions and replan. Its lightweight verifier compares the model’s imagined future with real observations and triggers replanning when they diverge, improving robustness while reducing model calls and execution time.</span>
+              <span class="lang-zh">FFDC-WAM 自适应决定何时停止执行预测动作并重新规划。其轻量级验证器比较模型想象的未来与真实观测，在两者出现偏差时触发重新规划，从而提高鲁棒性，并减少模型调用次数与执行时间。</span>
+            </p>
           </li>
         </ul>
       </section>
 
-      <section id="experience">
-        <h2><span class="lang-en">Experience</span><span class="lang-zh">实习经历</span></h2>
-        <ul class="item-list">
-          <!-- TODO: add internships; duplicate this block for each position -->
-          <li>
-            <span class="item-title">
-              <span class="lang-en">Research Intern, Company / Lab Name</span>
-              <span class="lang-zh">公司 / 实验室名称，研究实习生</span>
-            </span>
-            <span class="item-date">20XX – 20XX</span>
-            <span class="item-desc">
-              <span class="lang-en">Brief description of what you worked on.</span>
-              <span class="lang-zh">简要描述实习期间的工作内容。</span>
-            </span>
-          </li>
-        </ul>
-      </section>
-
-      <section id="publications">
-        <h2><span class="lang-en">Publications</span><span class="lang-zh">论文发表</span></h2>
-        <ul class="item-list">
-          <li>
-            <span class="item-title">AnyStep-WAM: Budget-Aligned Distillation and Adaptive Inference for World Action Models</span>
-            <span class="item-desc">Rui Wang, Xiangyu Wang, Donglin Yang, Yibo Li, <strong>Canyang Chen</strong>, Zhongrui Wang, Xiaojuan Qi.<br>
-            <span class="lang-en"><em>arXiv preprint arXiv:2609.33748</em>, 2026.</span>
-            <span class="lang-zh"><em>arXiv 预印本 arXiv:2609.33748</em>，2026。</span>
-            [<a href="https://arxiv.org/abs/2609.33748" target="_blank" rel="noopener">arXiv</a>]
-            [<a href="https://arxiv.org/pdf/2609.33748" target="_blank" rel="noopener">PDF</a>]</span>
-          </li>
-          <li>
-            <span class="item-title">When to Trust Imagination: Adaptive Action Execution for World Action Models</span>
-            <span class="item-desc">Rui Wang, Yue Zhang, <strong>Canyang Chen</strong>, Jiehong Lin, Zhongrui Wang, Xiaojuan Qi.<br>
-            <span class="lang-en"><em>arXiv preprint arXiv:2605.06222</em>, 2026.</span>
-            <span class="lang-zh"><em>arXiv 预印本 arXiv:2605.06222</em>，2026。</span>
-            [<a href="https://arxiv.org/abs/2605.06222" target="_blank" rel="noopener">arXiv</a>]
-            [<a href="https://arxiv.org/pdf/2605.06222" target="_blank" rel="noopener">PDF</a>]</span>
-          </li>
-        </ul>
+      <section id="background">
+        <h2><span class="lang-en">Background</span><span class="lang-zh">个人背景</span></h2>
+        <div class="background-grid">
+          <div id="education">
+            <h3><span class="lang-en">Education</span><span class="lang-zh">教育经历</span></h3>
+            <ul class="item-list">
+              <li>
+                <span class="item-title">
+                  <span class="lang-en">M.S. in Electronic Information, Southern University of Science and Technology (SUSTech)</span>
+                  <span class="lang-zh">南方科技大学，电子信息专业，硕士</span>
+                </span>
+                <span class="item-date">
+                  <span class="lang-en">2026 – 2029 (expected)</span>
+                  <span class="lang-zh">2026 – 2029（预计）</span>
+                </span>
+              </li>
+              <li>
+                <span class="item-title">
+                  <span class="lang-en">B.Eng. in Electronic Information Engineering, South China Normal University (SCNU)</span>
+                  <span class="lang-zh">华南师范大学，电子信息工程专业，本科</span>
+                </span>
+                <span class="item-date">2022 – 2026</span>
+              </li>
+            </ul>
+          </div>
+          <div id="experience">
+            <h3><span class="lang-en">Experience</span><span class="lang-zh">实习经历</span></h3>
+            <ul class="item-list">
+              <li>
+                <span class="item-title">
+                  <span class="lang-en">Algorithm Engineer Intern, MORPHI</span>
+                  <span class="lang-zh">墨奇智能，算法工程师实习生</span>
+                </span>
+                <span class="item-date">
+                  <span class="lang-en">Aug 2026 – Present</span>
+                  <span class="lang-zh">2026.08 – 至今</span>
+                </span>
+              </li>
+              <li>
+                <span class="item-title">
+                  <span class="lang-en">Algorithm Engineer Intern, Phibotics</span>
+                  <span class="lang-zh">费曼智核，算法工程师实习生</span>
+                </span>
+                <span class="item-date">
+                  <span class="lang-en">May 2026 – Aug 2026</span>
+                  <span class="lang-zh">2026.05 – 2026.08</span>
+                </span>
+              </li>
+            </ul>
+          </div>
+        </div>
       </section>
 
       <section id="contact">
